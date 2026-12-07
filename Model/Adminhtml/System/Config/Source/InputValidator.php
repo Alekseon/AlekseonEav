@@ -63,6 +63,7 @@ class InputValidator extends AbstractSource
             }
         }
 
+        $inputType = $inputType ?? '';
         if (isset($this->inputTypeValidators[$inputType])) {
             $validators = $this->inputTypeValidators[$inputType];
             return array_merge([0 => __('None')], $validators);
