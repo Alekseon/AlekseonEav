@@ -4,6 +4,10 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
+## [101.2.29] - 2026-12-22
+### Fixed
+- PHP 8.5 compatibility: null is no longer used as an array offset for an unset input type (input validator source) or an empty select value ([#56](https://github.com/Alekseon/AlekseonEav/pull/56))
+
 ## [101.2.28] - 2026-11-23
 ### Fixed
 - image attribute: a plain string path posted without a file upload is no longer stored, without a successful upload the value always comes from the database (only the "delete" flag is taken from the request)
