@@ -136,6 +136,7 @@ class Select extends AbstractInputType
         $sourceModel = $this->getSourceModel();
         $sourceModel->setStoreId($storeId);
         $options = $sourceModel->getOptionArray();
+        $value = $value ?? '';
         if (array_key_exists($value, $options)) {
             return $options[$value];
         }
